@@ -27,4 +27,3 @@ func (c *Client) SearchAndContents(ctx context.Context, query string) (*SearchRe
 	}
 	return c.Search(ctx, req)
 }
-
