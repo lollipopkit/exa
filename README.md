@@ -2,6 +2,7 @@
 
 Go SDK for the [Exa API](https://docs.exa.ai/reference/openapi-spec) (search, contents, similar, answer).
 
+
 ## Usage
 
 ```go
@@ -31,11 +32,12 @@ similar, _ := c.FindSimilar(ctx, exa.SimilarRequest{URL: "https://example.com"})
 
 // Ask for an answer with citations
 answer, _ := c.Answer(ctx, exa.AnswerRequest{Query: "What is Exa?"})
-_ = resp; _ = contents; _ = similar; _ = answer
 ```
 
-## Testing
 
-```bash
-go test ./...
-```
+## CLI
+
+- [Doc](./CLI.md)
+- Installation
+  - [Release page](https://github.com/lollipopkit/exa/releases)
+  - `go install github.com/lollipopkit/exa/cmd/cli@latest`
