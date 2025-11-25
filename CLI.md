@@ -2,33 +2,6 @@
 
 A command-line interface for the Exa API, enabling powerful search and content retrieval capabilities.
 
-## Installation
-
-### Build from source
-
-```bash
-# Clone the repository
-git clone https://github.com/lollipopkit/exa.git
-cd exa
-
-# Build the CLI
-make build
-
-# Install system-wide (optional)
-make install
-```
-
-### Build for multiple platforms
-
-```bash
-make build-all
-```
-
-This will build binaries for:
-- Linux (AMD64, ARM64)
-- macOS (Intel, Apple Silicon)
-- Windows (AMD64)
-
 ## Usage
 
 First, set your Exa API key as an environment variable:
@@ -170,54 +143,6 @@ Full JSON response from the Exa API, useful for scripting and integration.
 ### Cost Information
 
 When using the paid Exa API, the CLI will display cost information for each query at the bottom of the output (in table format) or in the JSON response.
-
-## Development
-
-### Build
-
-```bash
-make build
-```
-
-### Test
-
-```bash
-make test
-```
-
-### Lint
-
-```bash
-make lint
-```
-
-### Format
-
-```bash
-make fmt
-```
-
-### Run all checks
-
-```bash
-make check
-```
-
-## Troubleshooting
-
-### API Key Issues
-Make sure your API key is set correctly:
-```bash
-export EXA_API_KEY="your-key"
-# or use --api-key flag
-exa search "query" --api-key "your-key"
-```
-
-### Build Issues
-Make sure you have Go 1.20+ installed:
-```bash
-go version
-```
 
 ### Rate Limits
 The Exa API has rate limits. If you encounter rate limiting, consider:
